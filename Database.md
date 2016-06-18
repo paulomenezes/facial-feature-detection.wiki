@@ -1,0 +1,17 @@
+* Image: [Lenna.png]
+ * **Right eye**
+   * x: 24
+    * y: 36
+    * w: 54
+    * h: 54
+ * **Left eye**
+   * x: 91
+    * y: 43
+    * w: 43
+    * h: 43
+* Image: [data/002_1.jpg]
+ * **Right eye**
+   * x: 22
+    * y: 25
+    * w: 22
+    * h: 22
