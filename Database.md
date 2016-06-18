@@ -1,4 +1,9 @@
 * Image: [Lenna.png]
+ * **Face**
+   * x: 218
+    * y: 203 
+    * w: 171
+    * h: 171
  * **Right eye**
    * x: 24
     * y: 36
